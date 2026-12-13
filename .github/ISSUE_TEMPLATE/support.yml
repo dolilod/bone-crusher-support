@@ -1,0 +1,39 @@
+name: Bone Crusher support
+description: Ask a gameplay question or report a problem on iPhone or iPad.
+title: "[Support] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This report will be public.** Do not include your email, real name, phone number, Apple Account details, passwords, verification codes, save files, or other personal information. Please describe the problem in words. For a privacy question, keep it general.
+  - type: dropdown
+    id: topic
+    attributes:
+      label: Topic
+      options:
+        - Gameplay
+        - Launch or performance
+        - Saving or loading
+        - Privacy question
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Device model and system version, if relevant
+      placeholder: iPhone or iPad model and iOS or iPadOS version
+  - type: textarea
+    id: description
+    attributes:
+      label: How can we help?
+      description: For a bug, include what you did, what happened and what you expected.
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Before posting
+      options:
+        - label: I understand that this report is public and have left out personal information.
+          required: true
